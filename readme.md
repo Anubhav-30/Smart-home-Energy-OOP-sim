@@ -80,7 +80,7 @@ Clean, modular C++ implementation demonstrating `Appliance` and `HeavyAppliance`
 
 ```text
 
-├── smart_home_energy.cpp    # C++17 OOP energy monitoring & billing source code
+├── prgm.cpp    # C++17 OOP energy monitoring & billing source code
 ├── energy_report.txt        # Auto-generated daily consumption & billing audit file
 ├── docs/
 │   ├── hero.png             # Project overview & hero banner
