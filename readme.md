@@ -81,7 +81,6 @@ Clean, modular C++ implementation demonstrating `Appliance` and `HeavyAppliance`
 ```text
 
 ├── prgm.cpp    # C++17 OOP energy monitoring & billing source code
-├── energy_report.txt        # Auto-generated daily consumption & billing audit file
 ├── docs/
 │   ├── hero.png             # Project overview & hero banner
 │   ├── floorplan.png        # 2D 4-room floorplan & 230V smart meter telemetry
