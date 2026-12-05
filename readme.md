@@ -79,7 +79,7 @@ Clean, modular C++ implementation demonstrating `Appliance` and `HeavyAppliance`
 ## 📂 Repository Structure
 
 ```text
-├── index.html               # Standalone interactive 2D/3D web simulation & 3D page flythrough
+
 ├── smart_home_energy.cpp    # C++17 OOP energy monitoring & billing source code
 ├── energy_report.txt        # Auto-generated daily consumption & billing audit file
 ├── docs/
